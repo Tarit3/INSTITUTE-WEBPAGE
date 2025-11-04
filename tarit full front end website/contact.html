@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Your Institute</title>
+  <link rel="stylesheet" href="bba.css">
+</head>
+<body>
+    <header>
+    <nav class="sticky-nav">
+      <div class="nav-container">
+        <div class="nav-left">
+          <i class="fa-solid fa-house"></i>
+          <i class="fa-solid fa-brain"></i>
+          <span><strong>HEMMANT INSTITUTE</strong></span>
+        </div>
+        <div class="nav-right">
+          <a href="college4.html">Home</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="notice.html">Notice</a>
+          <a href="courses.html">Courses</a>
+          <select name="courses" id="courses" onchange="if(this.value) window.location.href=this.value;">
+  <option value="">-- Select a Course --</option>
+  <option value="btech.html">Bachelor of Technology</option>
+  <option value="bsc.html">Bachelor of Science in Nursing</option>
+  <option value="bba.html">Bachelor of Business Administration</option>
+  <option value="bca.html">Bachelor of Computer Application</option>
+</select>
+          <a href="about.html">About Us</a>
+          <button><a href="login.html">Log In</a></button>
+        </div>
+      </div>
+    </nav>
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>We’re here to help! Reach out with any questions about admissions, programs, or campus life.</p>
+
+    <div class="info">
+      <h2>Institute Information</h2>
+      <ul>
+        <li><strong>Name:</strong> Your Institute Name</li>
+        <li><strong>Address:</strong> 123 College Road, Kolkata, West Bengal, India</li>
+        <li><strong>Phone:</strong> +91-9876543210</li>
+        <li><strong>Email:</strong> info@yourinstitute.edu.in</li>
+        <li><strong>Website:</strong> <a href="#">www.yourinstitute.edu.in</a></li>
+      </ul>
+    </div>
+
+    <div class="hours">
+      <h2>Office Hours</h2>
+      <ul>
+        <li>Monday to Friday: 9:00 AM – 5:00 PM</li>
+        <li>Saturday: 9:00 AM – 1:00 PM</li>
+        <li>Sunday: Closed</li>
+      </ul>
+    </div>
+
+    
+
+    <div class="form">
+      <h2>Send Us a Message</h2>
+      <form action="/submit-contact" method="POST">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" name="subject">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+  
+  <footer style="text-align: center;">
+    <h3>Connect With Us</h3>
+    <p style="text-align: center;">📍 Location: Kolkata, Barasat Road, Kalyani</p>
+    <p>📞 Phone: 7866524515</p>
+    <p>📧 Email: hemmantinst65@gmail.com</p>
+    <p>🌐 Website: www.hemmatins.com</p>
+  </footer>
+</body>
+</html>
+</body>
+</html>

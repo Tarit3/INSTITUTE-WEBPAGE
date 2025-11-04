@@ -1,0 +1,16 @@
+#main{
+    background-image:url('https://www.shutterstock.com/image-vector/3d-realistic-white-building-university-260nw-2534696221.jpg') ;
+    height: 120vh;
+    width: 100%;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.fgn{
+    text-align: center;
+    padding-top: 120px;
+    padding-left: 120px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: solid;
+
+}

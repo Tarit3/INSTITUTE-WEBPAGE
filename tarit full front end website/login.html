@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Hemmant Institute</title>
+  <link rel="stylesheet" href="bba.css">
+  <head>
+  <meta charset="UTF-8">
+  <title>Login - Hemmant Institute</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+    }
+
+    .course-container {
+      max-width: 400px;
+      margin: 80px auto;
+      padding: 30px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .course-container h1 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 25px;
+    }
+
+    .login-form label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .login-form input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    .login-form button {
+      width: 100%;
+      padding: 12px;
+      background-color: #003366;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .login-form button:hover {
+      background-color: #0055aa;
+    }
+
+    .course-container p {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 15px;
+    }
+
+    .course-container a {
+      color: #003366;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .course-container a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 500px) {
+      .course-container {
+        margin: 40px 20px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="sticky-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-brain"></i>
+        <span><strong>HEMMANT INSTITUTE</strong></span>
+      </div>
+      <div class="nav-right">
+        <a href="college4.html">Home</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="notice.html">Notice</a>
+        <a href="courses.html">Courses</a>
+        <select name="courses" id="courses" onchange="if(this.value) window.location.href=this.value;">
+          <option value="">-- Select a Course --</option>
+          <option value="btech.html">Bachelor of Technology</option>
+          <option value="bsc.html">Bachelor of Science in Nursing</option>
+          <option value="bba.html">Bachelor of Business Administration</option>
+          <option value="bca.html">Bachelor of Computer Application</option>
+        </select>
+        <a href="about.html">About Us</a>
+        <button><a href="login.html">Log In</a></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Login Form -->
+  <div class="course-container">
+    <h1>Log In</h1>
+    <form action="login_process.php" method="post" class="login-form">
+      <label for="username"><strong>Username:</strong></label>
+      <input type="text" id="username" name="username" required><br><br>
+
+      <label for="password"><strong>Password:</strong></label>
+      <input type="password" id="password" name="password" required><br><br>
+
+      <button type="submit">Log In</button>
+    </form>
+    <p>Don't have an account? <a href="register.html">Register here</a>.</p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <h3>Connect With Us</h3>
+    <p>📍 Location: Kolkata, Barasat Road, Kalyani</p>
+    <p>📞 Phone: 7866524515</p>
+    <p>📧 Email: hemmantinst65@gmail.com</p>
+    <p>🌐 Website: www.hemmatins.com</p>
+  </footer>
+
+</body>
+</html>

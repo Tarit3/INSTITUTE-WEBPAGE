@@ -1,0 +1,105 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemmant Institute</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    nav.sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: aqua;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    nav table {
+      width: 100%;
+    }
+    nav td {
+      padding: 10px;
+    }
+    button a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="sticky-nav">
+      <table>
+        <tr>
+          <td><i class="fa-regular fa-house"></i></td>
+          <td><i class="fa-regular fa-brain-circuit"></i></td>
+          <td><b>HEMMANT INSTITUTE</b></td>
+          <td colspan="7"><a href="contact.html" style="color:black">CONTACT US</a></td>
+          <td><a href="notice.html" style="color: black;">NOTICE</a></td>
+          <td>
+            <a href="cou.html" style="color: black;">COURSES</a>
+            <select name="COURSEs" style="width: 250px;">
+             <select name="courses" id="courses" onchange="if(this.value) window.location.href=this.value;">
+  <option value="">-- Select a Course --</option>
+  <option value="btech.html">Bachelor of Technology</option>
+  <option value="bsc.html">Bachelor of Science in Nursing</option>
+  <option value="bba.html">Bachelor of Business Administration</option>
+  <option value="bca.html">Bachelor of Computer Application</option>
+</select>
+          </td>
+          <td><a href="about.html" style="color: black;">ABOUT US</a></td>
+          <td>
+            <button style="color: rgb(53, 104, 148);">
+              <a href="login.html" style="color: black;">LOG IN</a>
+            </button>
+          </td>
+        </tr>
+      </table>
+    </nav>
+
+    <div id="main">
+      <h1 class="fgn">WELCOME TO THE HEMMANT INSTITUTE OF TECHNOLOGY</h1>
+      <p>
+        Here’s a warm and professional welcome message you can feature on the homepage of your institute’s website. It’s designed to inspire trust, reflect academic excellence, and invite visitors to explore more:
+      </p>
+      <p><b>Welcome to Hemmant Institute</b></p>
+      <p>
+        <b>At Hemmant Institute</b>, we believe education is the foundation of transformation. Located in the heart of Kolkata, our institute is a vibrant hub of learning, innovation, and community spirit.
+      </p>
+      <p>
+        <b>Our Mission:</b><br />
+        To empower students with knowledge, skills, and values that prepare them to thrive in a rapidly changing world.
+      </p>
+      <p>
+        <b>What We Offer:</b><br />
+        - World-class academic programs across diverse disciplines<br />
+        - Experienced faculty committed to student success<br />
+        - State-of-the-art facilities and digital learning tools<br />
+        - A nurturing environment that fosters creativity and leadership
+      </p>
+      <p>
+        <b>Join Our Community:</b><br />
+        Whether you're a prospective student, parent, educator, or partner, we invite you to explore our campus, connect with our team, and discover how Hemmant Institute can help shape a brighter future.
+      </p>
+    </div>
+  </header>
+
+  <footer style="background-color: blueviolet;">
+    <h3>Connect With Us</h3>
+    <p>
+      Whether you're a student, parent, educator, or partner, we invite you to explore our institute and discover how we can help shape your future.
+    </p>
+    <p>
+      📍 Location: Kolkata, Barasat Road, Kalyani<br />
+      📞 Phone: 7866524515<br />
+      📧 Email: hemmantinst65@gmail.com<br />
+      🌐 Website: www.hemmatins.com
+    </p>
+  </footer>
+</body>
+</html>

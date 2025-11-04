@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses Offered</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    header {
+      background-color: #0077cc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .course-list {
+      margin-top: 100px;
+    }
+    .course {
+      background-color: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .course h3 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<link rel="stylesheet" href="bba.css">
+<body>
+   
+  <nav class="sticky-nav">
+      <div class="nav-container">
+        <div class="nav-left">
+          <i class="fa-solid fa-house"></i>
+          <i class="fa-solid fa-brain"></i>
+          <span><strong>HEMMANT INSTITUTE</strong></span>
+        </div>
+        <div class="nav-right">
+          <a href="college4.html">Home</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="notice.html">Notice</a>
+          <a href="courses.html">Courses</a>
+        <select name="courses" id="courses" onchange="if(this.value) window.location.href=this.value;">
+  <option value="">-- Select a Course --</option>
+  <option value="btech.html">Bachelor of Technology</option>
+  <option value="bsc.html">Bachelor of Science in Nursing</option>
+  <option value="bba.html">Bachelor of Business Administration</option>
+  <option value="bca.html">Bachelor of Computer Application</option>
+</select>
+          <a href="about.html">About Us</a>
+          <button><a href="login.html">Log In</a></button>
+        </div>
+      </div>
+    </nav>
+  <header>
+    <h1>Our Courses</h1>
+    <p>Explore a variety of learning opportunities</p>
+  </header>
+
+  <section class="course-list">
+    <div class="course">
+      <h3>BATCHELOR OF BUSSINESS ASSOCIATION</h3>
+      <p>Businnes realted, sales,production,Mangment.</p>
+    </div>
+    <div class="course">
+      <h3>BACHELOR OF TECHNOLOGY</h3>
+      <p>Master Python, data analysis, machine learning, and visualization techniques.</p>
+    </div>
+    <div class="course">
+      <h3>BACHELOR OF COMPUTER APPLICATION</h3>
+      <p>Explore design principles, Adobe tools, and create stunning visual content.</p>
+    </div>
+    <div class="course">
+      <h3>BSC NURSUNING</h3>
+      <p>Bascis procedure,giving cpr,stiching.</p>
+    </div>
+  </section>
+   
+  <footer>
+    <h3>Connect With Us</h3>
+    <p>📍 Location: Kolkata, Barasat Road, Kalyani</p>
+    <p>📞 Phone: 7866524515</p>
+    <p>📧 Email: hemmantinst65@gmail.com</p>
+    <p>🌐 Website: www.hemmatins.com</p>
+  </footer>
+
+</body>
+</html>

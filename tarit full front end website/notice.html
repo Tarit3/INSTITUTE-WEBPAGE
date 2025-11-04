@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notice Board</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #5c95cf;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 10000px;
+      max-height: 900px;
+      margin: 180px auto;
+      background-color: #fff;
+      padding: 30px;
+      
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .notice {
+      border-left: 5px solid #447fbd;
+      padding: 15px;
+      margin: 20px 0;
+      background-color: #2f3942;
+    }
+    .notice h2 {
+      margin-top: 0;
+      color: #007BFF;
+    }
+    .notice p {
+      margin: 5px 0;
+      color: #d45959;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #888;
+    }
+  </style>
+  <link rel="stylesheet" href="bba.css">
+</head>
+<body>
+  
+  <nav class="sticky-nav">
+      <div class="nav-container">
+        <div class="nav-left">
+          <i class="fa-solid fa-house"></i>
+          <i class="fa-solid fa-brain"></i>
+          <span><strong>HEMMANT INSTITUTE</strong></span>
+        </div>
+        <div class="nav-right">
+          <a href="college4.html">Home</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="notice.html">Notice</a>
+          <a href="courses.html">Courses</a>
+          <select name="courses" id="courses" onchange="if(this.value) window.location.href=this.value;">
+  <option value="">-- Select a Course --</option>
+  <option value="btech.html">Bachelor of Technology</option>
+  <option value="bsc.html">Bachelor of Science in Nursing</option>
+  <option value="bba.html">Bachelor of Business Administration</option>
+  <option value="bca.html">Bachelor of Computer Application</option>
+</select>
+          <a href="about.html">About Us</a>
+          <button><a href="login.html">Log In</a></button>
+        </div>
+      </div>
+    </nav>
+  <div class="container">
+    <h1>Notice Board</h1>
+
+    <div class="notice">
+      <h2>Holiday Announcement</h2>
+      <p>All classes will remain suspended on October 20th due to Durga Puja celebrations.</p>
+      <p><strong>Issued by:</strong> School Administration</p>
+    </div>
+
+    <div class="notice">
+      <h2>Exam Schedule</h2>
+      <p>The mid-term exams will commence from November 5th. Detailed schedule will be shared soon.</p>
+      <p><strong>Issued by:</strong> Examination Cell</p>
+    </div>
+
+
+  <footer>
+    <h3>Connect With Us</h3>
+    <p>📍 Location: Kolkata, Barasat Road, Kalyani</p>
+    <p>📞 Phone: 7866524515</p>
+    <p>📧 Email: hemmantinst65@gmail.com</p>
+    <p>🌐 Website: www.hemmatins.com</p>
+  </footer>
+</body>
+</html>
